@@ -49,9 +49,9 @@ Output: 3
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.2 MB  
-**Submitted:** 2026-12-08T14:15:24.844Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 10.8 MB (beats 23.10%)  
+**Submitted:** 2026-12-08T14:17:49.168Z  
 
 ```cpp
 class Solution {
@@ -83,7 +83,7 @@ public:
     int rob(vector<int>& nums) {
         n = nums.size();
         if(n==1) return nums[0];
-        if(n==2) return 0;
+        if(n==2) return max(nums[0],nums[1]);
         return max(tabufirst(nums),tabusecond(nums));
     }
 };
